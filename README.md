@@ -1,2 +1,2 @@
 # PromptAssassin
-Less prompt noise > Lower token usage
+Some initial investigations into whether reducing the size of the prompt actually impacts the accuracy of a prompt
